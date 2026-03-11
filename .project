@@ -1,7 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <projectDescription>
 	<name>JavaPrograms</name>
+	<name>JavaPrograms3423423</name>
+
 	<comment></comment>
+	<comment></comment>
+
 	<projects>
 	</projects>
 	<buildSpec>
@@ -14,4 +18,6 @@
 	<natures>
 		<nature>org.eclipse.jdt.core.javanature</nature>
 	</natures>
+	<name>JavaPrograms3423423</name>
+
 </projectDescription>
